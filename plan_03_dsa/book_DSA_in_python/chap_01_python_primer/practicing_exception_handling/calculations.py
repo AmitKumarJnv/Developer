@@ -1,6 +1,4 @@
 # calculations.py
-import logging
-
 # Custom exception is still the best practice
 class EmptyListError(Exception):
     pass
