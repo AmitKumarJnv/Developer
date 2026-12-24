@@ -1,0 +1,4 @@
+- Reference Links
+    - [CrackingTheSQLInterview](https://github.com/xoraus/CrackingTheSQLInterview)
+    - [datalemur-sql-tutorial](https://datalemur.com/sql-tutorial)
+    - [leetcode.com-studyplan-top-sql-50](https://leetcode.com/studyplan/top-sql-50/)
